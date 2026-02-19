@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GitHub\\L_Team\\L_Team_Template\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\EndScene\\EndScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Scene\\EndScene\\EndScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Base\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Base\\Base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Player\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Player\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\GameObject\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Enemy\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Helth\\HelthObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Helth\\HelthObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\GameObject\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Object\\Enemy\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\GameMain\\GameMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Scene\\GameMain\\GameMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Vector2D\\UserTemplate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Vector2D\\UserTemplate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\AppMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:AppMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|C:\\GitHub\\L_Team\\L_Team_Template\\Timer\\Timer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{19AC9179-E042-4ED2-81D2-8C82BD852416}|L_Team_Template.vcxproj|solutionrelative:Timer\\Timer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Base.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.h",
+              "RelativeDocumentMoniker": "Object\\Base\\Base.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.h",
+              "RelativeToolTip": "Object\\Base\\Base.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:22:08.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.h",
+              "RelativeDocumentMoniker": "Object\\Player\\Player.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.h",
+              "RelativeToolTip": "Object\\Player\\Player.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:22:04.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enemy.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.h",
+              "RelativeDocumentMoniker": "Object\\Enemy\\Enemy.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.h",
+              "RelativeToolTip": "Object\\Enemy\\Enemy.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:21:59.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HelthObject.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Helth\\HelthObject.h",
+              "RelativeDocumentMoniker": "Object\\Helth\\HelthObject.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Helth\\HelthObject.h",
+              "RelativeToolTip": "Object\\Helth\\HelthObject.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:21:55.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.h",
+              "RelativeDocumentMoniker": "Object\\GameObject\\GameObject.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.h",
+              "RelativeToolTip": "Object\\GameObject\\GameObject.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:21:30.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameObject.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.cpp",
+              "RelativeDocumentMoniker": "Object\\GameObject\\GameObject.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\GameObject\\GameObject.cpp",
+              "RelativeToolTip": "Object\\GameObject\\GameObject.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:21:27.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Base.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.cpp",
+              "RelativeDocumentMoniker": "Object\\Base\\Base.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Base\\Base.cpp",
+              "RelativeToolTip": "Object\\Base\\Base.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:11:56.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.cpp",
+              "RelativeDocumentMoniker": "Object\\Player\\Player.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Player\\Player.cpp",
+              "RelativeToolTip": "Object\\Player\\Player.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:08:40.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.cpp",
+              "RelativeDocumentMoniker": "Object\\Enemy\\Enemy.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Object\\Enemy\\Enemy.cpp",
+              "RelativeToolTip": "Object\\Enemy\\Enemy.cpp",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAAADsAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:08:37.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EndScene.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\EndScene\\EndScene.cpp",
+              "RelativeDocumentMoniker": "Scene\\EndScene\\EndScene.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\EndScene\\EndScene.cpp",
+              "RelativeToolTip": "Scene\\EndScene\\EndScene.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:07:52.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GameMain.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\GameMain\\GameMain.cpp",
+              "RelativeDocumentMoniker": "Scene\\GameMain\\GameMain.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Scene\\GameMain\\GameMain.cpp",
+              "RelativeToolTip": "Scene\\GameMain\\GameMain.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:06:18.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserTemplate.h",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Vector2D\\UserTemplate.h",
+              "RelativeDocumentMoniker": "Vector2D\\UserTemplate.h",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Vector2D\\UserTemplate.h",
+              "RelativeToolTip": "Vector2D\\UserTemplate.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T04:05:27.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Timer.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\Timer\\Timer.cpp",
+              "RelativeDocumentMoniker": "Timer\\Timer.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\Timer\\Timer.cpp",
+              "RelativeToolTip": "Timer\\Timer.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T04:03:58.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppMain.cpp",
+              "DocumentMoniker": "C:\\GitHub\\L_Team\\L_Team_Template\\AppMain.cpp",
+              "RelativeDocumentMoniker": "AppMain.cpp",
+              "ToolTip": "C:\\GitHub\\L_Team\\L_Team_Template\\AppMain.cpp",
+              "RelativeToolTip": "AppMain.cpp",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAADUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T03:13:21.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
