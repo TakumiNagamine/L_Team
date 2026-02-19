@@ -1,5 +1,0 @@
-﻿  EndScene.cpp
-C:\dxlib\DxFunctionWin.h(268,1): warning C4010: 単一行コメント (//) に、行連結文字があります。
-  (ソース ファイル 'Scene/EndScene/EndScene.cpp' をコンパイルしています)
-  
-  L_Team_Template.vcxproj -> C:\PG\L_Team_Template\x64\Debug\L_Team_Template.exe
